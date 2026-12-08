@@ -1,52 +1,53 @@
-# Portfólio — Ana Guedes
+# 💻 Portfólio — Ana Guedes
 
-Site pessoal bilíngue (português/inglês), responsivo, desenvolvido com HTML, CSS e JavaScript puro.
+Portfólio pessoal desenvolvido para apresentar minha trajetória acadêmica e profissional, experiências, projetos e conhecimentos na área de tecnologia.
 
-## Como visualizar
-1. Extraia o arquivo ZIP.
-2. Abra `index.html` no navegador.
-3. Para desenvolvimento local, você também pode usar a extensão **Live Server** do VS Code.
+🌐 **Site:** [Acesse meu portfólio](COLOQUE_AQUI_O_LINK_PUBLICADO)
 
-## Personalizações antes de publicar
+## ✨ Sobre o projeto
 
-### Foto de perfil
-Adicione sua foto profissional em `assets/foto-perfil.webp`. O espaço da foto já está preparado na apresentação; enquanto a imagem não for adicionada, o site mostra as iniciais AG. Prefira uma foto nítida, com boa iluminação e enquadramento de rosto/ombros.
+Este portfólio foi desenvolvido com HTML5, CSS3 e JavaScript puro, com uma interface moderna, responsiva e bilíngue (português e inglês).
 
-Abra `script.js` e preencha:
-- `LINKEDIN_URL`: URL completa do seu perfil LinkedIn.
-- `EMAIL`: seu e-mail profissional.
+O projeto reúne informações sobre minha formação em Sistemas de Informação, experiências profissionais, projetos acadêmicos e pessoais, além das tecnologias e ferramentas com as quais tenho contato.
 
-No `index.html`, troque `SEUEMAIL@EXEMPLO.COM` pelo seu e-mail ou deixe que o JavaScript atualize os links quando `EMAIL` estiver preenchido.
+## 🚀 Tecnologias utilizadas
 
-Revise também:
-- datas e descrições da trajetória;
-- confirme se as descrições dos projetos e da experiência podem ser divulgadas publicamente;
-- projetos e links reais;
-- tecnologias conforme seu nível de domínio;
-- localização, caso queira exibi-la.
+- HTML5
+- CSS3
+- JavaScript
 
-## Publicação gratuita
-Você pode publicar pelo GitHub Pages:
-1. Crie um repositório público no GitHub.
-2. Envie os arquivos desta pasta para a raiz do repositório.
-3. Vá em **Settings → Pages**.
-4. Em **Build and deployment**, selecione **Deploy from a branch**, escolha `main` e `/ (root)`.
-5. Salve e aguarde o endereço do site.
+## 📌 Seções do portfólio
 
-Também é possível publicar pela Netlify ou Vercel.
+- **Apresentação:** introdução e links profissionais.
+- **Sobre mim:** trajetória acadêmica e interesses na tecnologia.
+- **Experiências:** experiências de estágio e atuação profissional.
+- **Projetos:** projetos acadêmicos e pessoais.
+- **Habilidades:** tecnologias, linguagens e ferramentas.
+- **Contato:** canais para conexão profissional.
 
-## Estrutura
-- `index.html` — conteúdo e estrutura.
-- `style.css` — identidade visual e responsividade.
-- `script.js` — idioma, menu mobile, animações e links pessoais.
+## 🌱 Principais projetos em destaque
 
+- Projeto Kanban de atualização de estações de trabalho, desenvolvido no Notion.
+- Gerenciador de Despesas.
+- Jogo da Cobrinha.
 
-## Atualizações da versão 4
-- Apresentação com frase mais delicada.
-- Frase de destaque na seção “Quem sou eu”.
-- Figma incluído em Ferramentas & Cloud.
-- Contraste de textos reforçado e detalhes em verde neon (`#39FF14`).
-- Projetos em destaque: projeto Kanban no Notion, Gerenciador de Despesas e Jogo da Cobrinha.
-- Rodapé atualizado para “Feito com curiosidade, criatividade por Ana Guedes.”
+## 🎨 Características
 
-Os links dos projetos direcionam para as páginas informadas pela autora. A descrição do Gerenciador de Despesas é uma síntese breve baseada no nome e na finalidade aparente do projeto.
+- Design moderno com identidade visual tecnológica.
+- Tema escuro com detalhes em verde neon (`#39FF14`).
+- Layout responsivo para diferentes dispositivos.
+- Alternância entre português e inglês.
+- Animações e interações com JavaScript.
+
+## 👩‍💻 Desenvolvido por
+
+**Ana Guedes**
+
+Estudante de Sistemas de Informação na Faculdade COTEMIG, interessada em desenvolvimento de software, análise de dados, inteligência artificial e cibersegurança.
+
+- [GitHub](https://github.com/anaguedez)
+- [LinkedIn](https://www.linkedin.com/in/ana-elisa-guedes-costa-988282303/)
+
+---
+
+*Feito com curiosidade, criatividade e paixão por tecnologia. 💚*
