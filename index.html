@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b14">
+  <meta name="description" content="Portfólio de Ana Guedes — tecnologia, desenvolvimento, dados e inovação.">
+  <title>Ana Guedes | Portfólio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+  <div class="noise"></div>
+  <div class="progress" id="progress"></div>
+
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Ana Guedes - início">
+      <span class="brand-mark">AG</span>
+      <span>ana<span class="accent">.</span>dev</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+      <i data-lucide="menu"></i>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#about" data-i18n="nav_about">Sobre</a>
+      <a href="#skills" data-i18n="nav_skills">Habilidades</a>
+      <a href="#projects" data-i18n="nav_projects">Projetos</a>
+      <a href="#journey" data-i18n="nav_journey">Trajetória</a>
+      <a href="#contact" data-i18n="nav_contact">Contato</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="lang-switch" id="langSwitch" aria-label="Mudar idioma">EN <span>↗</span></button>
+      <a class="header-cta" href="#contact" data-i18n="nav_cta">
+        Vamos conversar <i data-lucide="arrow-up-right"></i>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-grid"></div>
+
+      <div class="hero-copy reveal">
+        <div class="profile-photo-wrap" aria-label="Foto de perfil de Ana Guedes">
+          <span class="profile-initials">AG</span>
+          <img src="assets/foto-perfil.webp" alt="Foto profissional de Ana Guedes" onerror="this.style.display='none'">
+        </div>
+
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          <span data-i18n="available">EM CONSTANTE APRENDIZADO &amp; EVOLUÇÃO</span>
+        </div>
+
+        <p class="hero-kicker" data-i18n="hero_kicker">Olá, mundo! Eu sou</p>
+        <h1>Ana<br><span class="gradient-text">Guedes.</span></h1>
+        <h2 data-i18n="hero_role">Tecnologia, dados e soluções com propósito.</h2>
+
+        <p class="hero-description" data-i18n="hero_desc">
+          Sou estudante de Sistemas de Informação e entusiasta de tecnologia. Gosto de transformar ideias e dados em soluções úteis, conectando desenvolvimento, análise e inovação.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#projects">
+            <span data-i18n="see_projects">Conheça meus projetos</span>
+            <i data-lucide="arrow-down-right"></i>
+          </a>
+          <a class="button button-ghost" href="#contact">
+            <span data-i18n="talk_to_me">Entre em contato</span>
+            <i data-lucide="send"></i>
+          </a>
+        </div>
+
+        <div class="social-row">
+          <a href="https://github.com/anaguedez" target="_blank" rel="noopener noreferrer">
+            <i data-lucide="github"></i><span>GitHub</span>
+          </a>
+          <a href="https://www.linkedin.com/in/ana-elisa-guedes-costa-988282303/" target="_blank" rel="noopener noreferrer">
+            <i data-lucide="linkedin"></i><span>LinkedIn</span>
+          </a>
+          <span class="social-separator"></span>
+          <span class="mono muted">Belo Horizonte, BR</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="code-card">
+          <div class="code-top">
+            <div class="window-dots"><b></b><b></b><b></b></div>
+            <span>ana-guedes.js</span>
+            <i data-lucide="more-horizontal"></i>
+          </div>
+
+          <div class="code-content">
+            <div><span class="line-no">01</span><span class="code-purple">const</span> <span class="code-blue">developer</span> = {</div>
+            <div><span class="line-no">02</span>&nbsp;&nbsp;name: <span class="code-green">'Ana Guedes'</span>,</div>
+            <div><span class="line-no">03</span>&nbsp;&nbsp;area: <span class="code-green">'Technology'</span>,</div>
+            <div><span class="line-no">04</span>&nbsp;&nbsp;interests: [</div>
+            <div><span class="line-no">05</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-orange">'Development'</span>,</div>
+            <div><span class="line-no">06</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-orange">'Data'</span>,</div>
+            <div><span class="line-no">07</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-orange">'Innovation'</span></div>
+            <div><span class="line-no">08</span>&nbsp;&nbsp;],</div>
+            <div><span class="line-no">09</span>&nbsp;&nbsp;learning: <span class="code-purple">true</span></div>
+            <div><span class="line-no">10</span>};<span class="cursor"></span></div>
+          </div>
+
+          <div class="code-footer">
+            <span><span class="status-dot"></span> <span data-i18n="code_status">sempre construindo</span></span>
+            <span>UTF-8</span>
+          </div>
+        </div>
+
+        <div class="floating-chip chip-top"><i data-lucide="braces"></i><span>creative.dev()</span></div>
+        <div class="floating-chip chip-bottom"><i data-lucide="brain-circuit"></i><span>curiosity.exe</span></div>
+        <div class="visual-caption mono">FIG. 01 — <span data-i18n="visual_caption">UM POUCO DO MEU UNIVERSO</span></div>
+      </div>
+
+      <a class="scroll-hint mono" href="#about">
+        <span data-i18n="scroll">ROLE PARA DESCOBRIR</span>
+        <i data-lucide="arrow-down"></i>
+      </a>
+    </section>
+
+    <section class="section section-shell" id="about">
+      <div class="section-heading reveal">
+        <span class="section-index">01 /</span>
+        <div>
+          <p class="eyebrow" data-i18n="about_label">QUEM SOU EU</p>
+          <h2 data-i18n="about_title">Mais do que código.<br><span class="gradient-text">Curiosidade em movimento.</span></h2>
+        </div>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-main reveal">
+          <p class="lead" data-i18n="about_lead">Curiosa por natureza. Criativa por essência. Tech por paixão.</p>
+          <p data-i18n="about_p1">
+            Atualmente curso Sistemas de Informação na Faculdade COTEMIG. Minha jornada passa pelo desenvolvimento de aplicações, análise e gestão de dados e pela busca constante por maneiras melhores de construir soluções.
+          </p>
+          <p data-i18n="about_p2">
+            Tenho interesse em explorar diferentes áreas da tecnologia — especialmente desenvolvimento web, ciência de dados, inteligência artificial e cibersegurança. Gosto de aprender na prática, colaborar com pessoas e transformar desafios em oportunidades de evolução.
+          </p>
+          <a class="text-link" href="https://github.com/anaguedez" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="github_more">Veja o que estou construindo no GitHub</span>
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+
+        <aside class="about-aside reveal">
+          <div class="mini-card">
+            <span class="mini-icon"><i data-lucide="graduation-cap"></i></span>
+            <div>
+              <small data-i18n="education">FORMAÇÃO</small>
+              <strong data-i18n="degree">Sistemas de Informação</strong>
+              <span>Faculdade COTEMIG</span>
+            </div>
+          </div>
+
+          <div class="mini-card">
+            <span class="mini-icon"><i data-lucide="map-pin"></i></span>
+            <div>
+              <small data-i18n="location">LOCALIZAÇÃO</small>
+              <strong>Belo Horizonte</strong>
+              <span>Minas Gerais, Brasil</span>
+            </div>
+          </div>
+
+          <div class="mini-card">
+            <span class="mini-icon"><i data-lucide="sparkles"></i></span>
+            <div>
+              <small data-i18n="currently">FOCO ATUAL</small>
+              <strong data-i18n="focus">Aprender, criar e evoluir</strong>
+              <span data-i18n="focus_sub">Um projeto de cada vez</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-shell" id="skills">
+      <div class="section-heading reveal">
+        <span class="section-index">02 /</span>
+        <div>
+          <p class="eyebrow" data-i18n="skills_label">CAIXA DE FERRAMENTAS</p>
+          <h2 data-i18n="skills_title">Tecnologias que fazem<br><span class="gradient-text">parte da jornada.</span></h2>
+        </div>
+      </div>
+
+      <p class="section-intro reveal" data-i18n="skills_intro">
+        Ferramentas e conhecimentos que venho explorando em projetos, estudos e experiências práticas.
+      </p>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="skill-card-head"><i data-lucide="code-2"></i><span>01</span></div>
+          <h3 data-i18n="skill_dev">Desenvolvimento</h3>
+          <p data-i18n="skill_dev_desc">Construção de interfaces e aplicações.</p>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>C#</span><span>Java</span><span>PHP</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card-head"><i data-lucide="chart-no-axes-combined"></i><span>02</span></div>
+          <h3 data-i18n="skill_data">Dados &amp; BI</h3>
+          <p data-i18n="skill_data_desc">Análise, visualização e gestão de dados.</p>
+          <div class="tags">
+            <span>Power BI</span><span>Qlik Sense</span><span>Python</span><span>SQL</span><span>Excel</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card-head"><i data-lucide="workflow"></i><span>03</span></div>
+          <h3 data-i18n="skill_tools">Ferramentas &amp; Cloud</h3>
+          <p data-i18n="skill_tools_desc">Organização, colaboração e produtividade.</p>
+          <div class="tags">
+            <span>GitHub</span><span>Git</span><span>Azure</span><span>VS Code</span><span>Visual Studio</span><span>Power Automate</span><span>Notion</span><span>Figma</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card-head"><i data-lucide="lightbulb"></i><span>04</span></div>
+          <h3 data-i18n="skill_interests">Interesses</h3>
+          <p data-i18n="skill_interests_desc">Áreas que despertam minha curiosidade.</p>
+          <div class="tags">
+            <span>Inteligência Artificial</span><span>Data Science</span><span>Cibersegurança</span><span>Inovação</span><span>UX</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="disclaimer mono" data-i18n="skills_note">* Tecnologias em diferentes níveis de experiência e aprendizado contínuo.</p>
+    </section>
+
+    <section class="section section-shell" id="projects">
+      <div class="section-heading reveal">
+        <span class="section-index">03 /</span>
+        <div>
+          <p class="eyebrow" data-i18n="projects_label">FEITO COM INTENÇÃO</p>
+          <h2 data-i18n="projects_title">Projetos em <span class="gradient-text">destaque.</span></h2>
+        </div>
+      </div>
+
+      <p class="section-intro reveal" data-i18n="projects_intro">
+        Um espaço para compartilhar experiências, estudos e soluções que representam minha evolução.
+      </p>
+
+      <div class="projects-grid">
+        <article class="project-card project-featured reveal">
+          <div class="project-art kanban-art">
+            <div class="kanban-window">
+              <div class="kanban-bar"><span></span><span></span><span></span></div>
+              <div class="kanban-columns">
+                <div><b></b><i></i><i></i></div>
+                <div><b></b><i></i><i></i></div>
+                <div><b></b><i></i></div>
+              </div>
+            </div>
+            <span class="art-label mono">PROJECT / 001</span>
+          </div>
+
+          <div class="project-info">
+            <div class="project-meta"><span data-i18n="project_academic">PROJETO ACADÊMICO</span><span>NOTION</span></div>
+            <h3 data-i18n="project1_title">Organização de projetos com Kanban</h3>
+            <p data-i18n="project1_desc">
+              Projeto acadêmico desenvolvido no Notion para organizar e acompanhar a atualização de estações de trabalho, utilizando um quadro Kanban para visualizar etapas, tarefas e progresso.
+            </p>
+            <div class="tags"><span>Notion</span><span>Kanban</span><span>Gestão de projetos</span></div>
+            <a class="project-link" href="https://app.notion.com/p/3edc3a039994805fbd53c43495dd7383?v=3edc3a039994806495ef000c00313703&amp;source=copy_link" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="view_project">Ver projeto</span><i data-lucide="arrow-up-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-art expenses-art">
+            <div class="expense-visual">
+              <span class="expense-symbol">R$</span>
+              <div class="expense-bars"><i></i><i></i><i></i><i></i></div>
+              <span class="expense-line"></span>
+            </div>
+            <span class="art-label mono">PROJECT / 002</span>
+          </div>
+
+          <div class="project-info">
+            <div class="project-meta"><span data-i18n="project_personal">PROJETO PESSOAL</span><span>GITHUB</span></div>
+            <h3 data-i18n="project2_title">Gerenciador de Despesas</h3>
+            <p data-i18n="project2_desc">
+              Aplicação criada para facilitar o registro e o acompanhamento de despesas, reunindo informações financeiras em uma interface prática e organizada.
+            </p>
+            <div class="tags"><span>Desenvolvimento</span><span>Organização</span><span>GitHub</span></div>
+            <a class="project-link" href="https://github.com/anaguedez/gerenciador-despesas" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="view_github">Ver no GitHub</span><i data-lucide="arrow-up-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-art snake-art">
+            <div class="snake-visual"><span>🐍</span><b>PLAY</b><i>● ● ●</i></div>
+            <span class="art-label mono">PROJECT / 003</span>
+          </div>
+
+          <div class="project-info">
+            <div class="project-meta"><span data-i18n="project_personal">PROJETO PESSOAL</span><span>GITHUB</span></div>
+            <h3 data-i18n="project3_title">Jogo da Cobrinha</h3>
+            <p data-i18n="project3_desc">
+              Uma versão digital do clássico jogo da cobrinha, criada para praticar programação e lógica — e trazer um pouco de diversão para a tela.
+            </p>
+            <div class="tags"><span>Jogo</span><span>Lógica</span><span>Desenvolvimento</span></div>
+            <a class="project-link" href="https://github.com/anaguedez/Jogo-da-Cobrinha-" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="view_github">Ver no GitHub</span><i data-lucide="arrow-up-right"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <div class="github-banner reveal">
+        <div>
+          <i data-lucide="github"></i>
+          <div>
+            <strong data-i18n="github_banner_title">Tem mais por aqui.</strong>
+            <p data-i18n="github_banner_desc">Acompanhe meus repositórios e projetos no GitHub.</p>
+          </div>
+        </div>
+        <a class="button button-ghost" href="https://github.com/anaguedez" target="_blank" rel="noopener noreferrer">
+          GitHub <i data-lucide="arrow-up-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <section class="section section-shell" id="journey">
+      <div class="section-heading reveal">
+        <span class="section-index">04 /</span>
+        <div>
+          <p class="eyebrow" data-i18n="journey_label">TRAJETÓRIA PROFISSIONAL</p>
+          <h2 data-i18n="journey_title">Experiências que construíram<br><span class="gradient-text">minha jornada.</span></h2>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-date mono">02/2026 — ATUALMENTE</div>
+          <div class="timeline-content">
+            <h3 data-i18n="dti_title">Estagiária de desenvolvimento de software — dti digital</h3>
+            <p data-i18n="dti_desc">
+              Atuação com levantamento e especificação de requisitos funcionais, priorização de backlog, definição de critérios de aceite, testes funcionais, homologação e acompanhamento de sprints.
+            </p>
+            <span class="timeline-type" data-i18n="internship_type">ESTÁGIO</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-date mono">06/2025 — 12/2025</div>
+          <div class="timeline-content">
+            <h3 data-i18n="segov_title">Estagiária de tecnologia — SEGOV</h3>
+            <p data-i18n="segov_desc">
+              Participação no desenvolvimento de soluções digitais e automações, em iniciativas de inovação e no acompanhamento de projetos de análise e gestão de dados.
+            </p>
+            <span class="timeline-type" data-i18n="internship_type">ESTÁGIO</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-date mono">09/2024 — 12/2024</div>
+          <div class="timeline-content">
+            <h3 data-i18n="fortus_title">Estagiária de criação de sites e design — Fortus Comunicação</h3>
+            <p data-i18n="fortus_desc">
+              Desenvolvimento de peças e designs com Canva, planejamento e execução de trabalhos, gerenciamento de prazos e criação de sites utilizando WordPress.
+            </p>
+            <span class="timeline-type" data-i18n="internship_type">ESTÁGIO</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact">
+      <div class="contact-glow"></div>
+
+      <div class="contact-inner reveal">
+        <p class="eyebrow">
+          <span class="status-dot"></span>
+          <span data-i18n="contact_label">CONEXÕES COMEÇAM COM UMA CONVERSA</span>
+        </p>
+
+        <h2 data-i18n="contact_title">Tem uma ideia?<br><span class="gradient-text">Vamos construir juntos.</span></h2>
+        <p data-i18n="contact_desc">
+          Estou aberta a conexões, oportunidades e conversas sobre tecnologia, desenvolvimento e inovação.
+        </p>
+
+        <a class="button button-primary contact-button" href="mailto:alineanaelisa28@gmail.com">
+          <span data-i18n="send_email">Enviar um e-mail</span>
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+
+        <div class="contact-socials">
+          <a href="https://github.com/anaguedez" target="_blank" rel="noopener noreferrer">
+            <i data-lucide="github"></i> GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/ana-elisa-guedes-costa-988282303/" target="_blank" rel="noopener noreferrer">
+            <i data-lucide="linkedin"></i> LinkedIn
+          </a>
+          <a href="mailto:alineanaelisa28@gmail.com">
+            <i data-lucide="mail"></i> E-mail
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-shell">
+    <a class="brand" href="#home">
+      <span class="brand-mark">AG</span>
+      <span>ana<span class="accent">.</span>dev</span>
+    </a>
+    <span class="mono" data-i18n="footer_note">Feito com curiosidade e ☕ por Ana Guedes.</span>
+    <a class="back-top mono" href="#home"><span data-i18n="back_top">VOLTAR AO TOPO</span> ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
